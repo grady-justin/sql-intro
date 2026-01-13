@@ -24,4 +24,4 @@
 -- | Billy      | Hamilton  |
 -- | Ian        | Happ      |
 
-
+Select players.first_name, players.last_name from stats inner join players on players.id = stats.player_id inner join teams on teams.id = stats.team_id where teams.year = 2020 and name = "Chicago Cubs"
